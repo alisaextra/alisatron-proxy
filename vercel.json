@@ -1,5 +1,17 @@
+
 {
   "rewrites": [
-    { "source": "/api/proxy/(.*)", "destination": "/api/proxy" }
+    {
+      "source": "/api/proxy/(.*)",
+      "destination": "/api/proxy"
+    }
+  ],
+  "functions": {
+    "api/proxy.js": {
+      "maxDuration": 60
+    }
+  },
+  "regions": [
+    "iad1"
   ]
 }
